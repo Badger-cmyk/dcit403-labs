@@ -1,45 +1,130 @@
 ================================================================================
 SENSOR AGENT EVENT LOG
-Started: 2026-01-29 11:39:56
+Started: 2026-02-12 14:42:53
 ================================================================================
 
-[2026-01-29 11:40:06] Perception Cycle Summary
+[2026-02-12 14:43:03] NEW DISASTER EVENT DETECTED: Earthquake
+{
+  "id": "EVENT_1770907383469",
+  "type": "Earthquake",
+  "severity": "CATASTROPHIC",
+  "severity_level": 5,
+  "location_name": "Downtown District",
+  "latitude": 5.6037,
+  "longitude": -0.187,
+  "affected_population": 578,
+  "timestamp": "2026-02-12 14:43:03"
+}
+
+[2026-02-12 14:43:03] CRITICAL ALERT: High severity event detected
+{
+  "event_id": "EVENT_1770907383469",
+  "severity": "CATASTROPHIC"
+}
+
+[2026-02-12 14:43:03] Perception Cycle Summary
 {
   "cycle_number": 3,
-  "active_events": 0,
-  "critical_events": 0,
+  "active_events": 1,
+  "critical_events": 1,
   "conditions": {
-    "temperature": 23.62,
-    "humidity": 56.77,
-    "wind_speed": 11.77,
-    "air_quality": 36,
-    "visibility": 9.87,
-    "timestamp": "2026-01-29 11:40:06"
+    "temperature": 26.46,
+    "humidity": 64.08,
+    "wind_speed": 10.62,
+    "air_quality": 43,
+    "visibility": 11.64,
+    "timestamp": "2026-02-12 14:43:03"
   }
 }
 
-[2026-01-29 11:40:16] Environmental Conditions Update
+[2026-02-12 14:43:13] Environmental Conditions Update
 {
-  "temperature": 26.56,
-  "humidity": 52.57,
-  "wind_speed": 7.97,
-  "air_quality": 30,
-  "visibility": 9.43,
-  "timestamp": "2026-01-29 11:40:16"
+  "temperature": 26.48,
+  "humidity": 60.5,
+  "wind_speed": 11.05,
+  "air_quality": 53,
+  "visibility": 12.88,
+  "timestamp": "2026-02-12 14:43:13"
 }
 
-[2026-01-29 11:40:21] Perception Cycle Summary
+[2026-02-12 14:43:18] NEW DISASTER EVENT DETECTED: Fire
+{
+  "id": "EVENT_1770907398469",
+  "type": "Fire",
+  "severity": "LOW",
+  "severity_level": 1,
+  "location_name": "Downtown District",
+  "latitude": 5.6037,
+  "longitude": -0.187,
+  "affected_population": 550,
+  "timestamp": "2026-02-12 14:43:18"
+}
+
+[2026-02-12 14:43:18] Perception Cycle Summary
 {
   "cycle_number": 6,
-  "active_events": 0,
-  "critical_events": 0,
+  "active_events": 2,
+  "critical_events": 1,
   "conditions": {
-    "temperature": 27.13,
-    "humidity": 52.28,
-    "wind_speed": 8.53,
-    "air_quality": 27,
-    "visibility": 9.25,
-    "timestamp": "2026-01-29 11:40:21"
+    "temperature": 25.59,
+    "humidity": 60.69,
+    "wind_speed": 9.5,
+    "air_quality": 46,
+    "visibility": 11.93,
+    "timestamp": "2026-02-12 14:43:18"
+  }
+}
+
+[2026-02-12 14:43:33] Perception Cycle Summary
+{
+  "cycle_number": 9,
+  "active_events": 2,
+  "critical_events": 1,
+  "conditions": {
+    "temperature": 26.0,
+    "humidity": 62.76,
+    "wind_speed": 7.44,
+    "air_quality": 37,
+    "visibility": 10.85,
+    "timestamp": "2026-02-12 14:43:33"
+  }
+}
+
+[2026-02-12 14:43:38] NEW DISASTER EVENT DETECTED: Fire
+{
+  "id": "EVENT_1770907418468",
+  "type": "Fire",
+  "severity": "HIGH",
+  "severity_level": 3,
+  "location_name": "Industrial Zone",
+  "latitude": 5.65,
+  "longitude": -0.15,
+  "affected_population": 4821,
+  "timestamp": "2026-02-12 14:43:38"
+}
+
+[2026-02-12 14:43:38] Environmental Conditions Update
+{
+  "temperature": 26.96,
+  "humidity": 60.35,
+  "wind_speed": 7.62,
+  "air_quality": 42,
+  "visibility": 10.14,
+  "timestamp": "2026-02-12 14:43:38"
+}
+
+[2026-02-12 14:43:48] Perception Cycle Summary
+{
+  "cycle_number": 12,
+  "active_events": 3,
+  "critical_events": 1,
+  "conditions": {
+    "temperature": 23.33,
+    "humidity": 57.05,
+    "wind_speed": 6.35,
+    "air_quality": 37,
+    "visibility": 11.95,
+    "timestamp": "2026-02-12 14:43:48"
   }
 }
 
