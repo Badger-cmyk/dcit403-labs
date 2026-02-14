@@ -1,0 +1,83 @@
+AGENT COMMUNICATION LOG
+Started: 2026-02-14 08:08:38
+
+[2026-02-14 08:08:49] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056529801",
+  "type": "Flood",
+  "severity": 3,
+  "location": "Industrial"
+}
+
+[2026-02-14 08:08:57] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056537808",
+  "type": "Flood",
+  "severity": 4,
+  "location": "Harbor"
+}
+
+[2026-02-14 08:09:05] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056545813",
+  "type": "Flood",
+  "severity": 5,
+  "location": "Harbor"
+}
+
+[2026-02-14 08:09:13] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056553816",
+  "type": "Fire",
+  "severity": 1,
+  "location": "Industrial"
+}
+
+[2026-02-14 08:09:21] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056561825",
+  "type": "Earthquake",
+  "severity": 4,
+  "location": "Harbor"
+}
+
+[2026-02-14 08:09:29] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056569834",
+  "type": "Flood",
+  "severity": 3,
+  "location": "Harbor"
+}
+
+[2026-02-14 08:09:37] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056577836",
+  "type": "Fire",
+  "severity": 2,
+  "location": "Downtown"
+}
+
+[2026-02-14 08:09:53] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056593844",
+  "type": "Earthquake",
+  "severity": 5,
+  "location": "Harbor"
+}
+
+[2026-02-14 08:10:06] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056606809",
+  "type": "Fire",
+  "severity": 4,
+  "location": "Downtown"
+}
+
+[2026-02-14 08:10:14] INFORM: SensorAgent <-> RescueAgent
+{
+  "id": "EVENT_1771056614818",
+  "type": "Flood",
+  "severity": 4,
+  "location": "Industrial"
+}
+
